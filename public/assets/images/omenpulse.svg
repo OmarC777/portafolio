@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="338" viewBox="0 0 440 338" fill="none">
+  <defs>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse" x="13" y="8">
+      <path d="M0 23V0h23" stroke="#75aee5" stroke-opacity=".12"/>
+    </pattern>
+    <radialGradient id="ambient" cx="0" cy="0" r="1" gradientTransform="translate(220 169) rotate(90) scale(169 240)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b3e64"/><stop offset="1" stop-color="#0e1c30"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="64" y1="169" x2="376" y2="169" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#638fef"/><stop offset=".55" stop-color="#55d9f4"/><stop offset="1" stop-color="#91e7ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ambient)" d="M0 0h440v338H0z"/>
+  <path fill="url(#grid)" d="M0 0h440v338H0z"/>
+  <rect x="45" y="78" width="350" height="182" rx="16" fill="#10223a" fill-opacity=".86" stroke="#3a5c83"/>
+  <path d="M62 120h316m-316 49h316m-316 49h316m-237-124v150m79-150v150m79-150v150" stroke="#416084" stroke-opacity=".5" stroke-dasharray="3 5"/>
+  <path d="M63 195h46l18-24 24 11 26-36 21 60 35-85 24 59 15-17 19 13 25-39 19 32h41" stroke="#24b5f1" stroke-opacity=".17" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M63 195h46l18-24 24 11 26-36 21 60 35-85 24 59 15-17 19 13 25-39 19 32h41" stroke="url(#wave)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="233" cy="121" r="4" fill="#a7f3ff"/>
+  <circle cx="316" cy="137" r="3" fill="#91e7ff"/>
+  <g fill="#749aca">
+    <circle cx="62" cy="96" r="2"/><circle cx="69" cy="96" r="2"/><circle cx="76" cy="96" r="2"/>
+    <circle cx="378" cy="242" r="2"/><circle cx="371" cy="242" r="2"/><circle cx="364" cy="242" r="2"/>
+  </g>
+</svg>

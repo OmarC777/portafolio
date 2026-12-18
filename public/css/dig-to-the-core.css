@@ -1,0 +1,45 @@
+.dig-page .case-hero h1 {
+  font-size: clamp(2.65rem, 6.2vw, 5.2rem);
+}
+
+.dig-page .case-hero-visual img {
+  max-block-size: none;
+}
+
+.dig-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.35rem, 1.5vw, 0.8rem);
+  margin-block-start: 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.dig-metrics li {
+  display: grid;
+  gap: 0.15rem;
+  padding: clamp(0.5rem, 2vw, 0.8rem);
+  text-align: center;
+}
+
+.dig-metrics strong {
+  color: var(--accent);
+  font: 600 clamp(1.1rem, 3vw, 1.55rem)/1.25 var(--mono);
+}
+
+.dig-metrics span {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.dig-page .gallery-open img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--background);
+}
+
+.dig-tools {
+  margin-block-start: 1rem;
+  align-items: stretch;
+}

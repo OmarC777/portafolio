@@ -1,0 +1,50 @@
+name: Publicar portafolio
+
+on:
+  workflow_dispatch:
+    inputs:
+      publication_approved:
+        description: 'Confirmo permisos del video, correo y CV actualizado'
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ inputs.publication_approved }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Obtener distribución limpia
+        uses: actions/checkout@v6
+      - name: Comprobar sustitución del CV
+        run: |
+          current=$(sha256sum public/assets/documents/omar-cruz-ortega-cv.pdf | cut -d ' ' -f 1)
+          if [ "$current" = "731768a102a3826ee999c5a250f8c32fcd48dca10f7fc30591b53a286cd82dcd" ]; then
+            echo "::error::Sustituye y autoriza el CV actualizado antes del lanzamiento."
+            exit 1
+          fi
+          if [ "$current" != "adde0eaff096426044fd5d009810b2d7f83166c0ee3d38fa58d29b59b1dfdbc3" ]; then
+            echo "::error::El CV no coincide con el documento actualizado autorizado."
+            exit 1
+          fi
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+      - name: Preparar artefacto público
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - name: Desplegar
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="description" content="Portafolio de Omar Josue Cruz Ortega, estudiante de Ciencias de la Informática en UPIICSA, IPN. Conoce sus proyectos, habilidades y formación.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Omar Cruz | Portafolio profesional">
+  <meta property="og:description" content="Proyectos personales y académicos, habilidades técnicas y formación de Omar Josue Cruz Ortega.">
+  <title>Omar Cruz | Portafolio profesional</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Omar Cruz, inicio">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <span class="brand-name" aria-hidden="true">Omar Cruz</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span>Menú</span>
+      </button>
+      <nav id="navegacion" class="site-nav" aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#formacion">Formación</a>
+        <a class="nav-contact" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="hero" aria-labelledby="titulo-inicio">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="hero-intro">Hola, mi nombre es</p>
+            <h1 id="titulo-inicio">Omar Josue<br><span>Cruz Ortega</span></h1>
+            <p class="hero-role">Estudiante de Ciencias de la Informática</p>
+            <p class="hero-description">Me interesa desarrollar software, explorar la inteligencia artificial y aplicar las tecnologías de la información para resolver problemas concretos.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#proyectos">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                Explorar proyectos
+              </a>
+              <button id="cv-button" class="button button-secondary" type="button" data-cv-file="assets/documents/omar-cruz-ortega-cv.pdf" aria-describedby="cv-status" disabled>
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4"/></svg>
+                Descargar CV
+              </button>
+            </div>
+            <p id="cv-status" class="cv-status" role="status">Habilita JavaScript y abre el sitio por HTTP para descargar el CV.</p>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <img src="assets/images/hero-orbit.svg" alt="" width="496" height="416" fetchpriority="high">
+          </div>
+        </div>
+        <ul class="hero-facts" aria-label="El portafolio en cifras">
+          <li><span class="fact-value">04</span><span>Proyectos</span></li>
+          <li><span class="fact-value">IPN — UPIICSA</span><span>Formación universitaria</span></li>
+          <li><span class="fact-value">01</span><span>Certificación</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section" aria-labelledby="titulo-sobre-mi">
+      <div class="container about-layout" data-reveal>
+        <div>
+          <p class="section-label">Perfil</p>
+          <h2 id="titulo-sobre-mi">Sobre mí</h2>
+          <div class="about-copy">
+            <p>Soy estudiante de Ciencias de la Informática en la UPIICSA del Instituto Politécnico Nacional y estoy concluyendo el cuarto semestre. Mi formación como técnico en Programación me dio las bases para empezar a desarrollar mis propios proyectos.</p>
+            <p>Me gusta descomponer problemas, explorar distintas soluciones y comprender cómo funcionan las tecnologías que utilizo. Mis principales áreas de interés son el desarrollo de software, la inteligencia artificial, las tecnologías de la información y el soporte técnico. Busco ampliar mis conocimientos mediante proyectos que me permitan aplicar la programación y el pensamiento lógico a problemas concretos.</p>
+          </div>
+          <dl class="profile-facts">
+            <div>
+              <dt><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Ubicación</dt>
+              <dd>Ciudad de México, México</dd>
+            </div>
+            <div>
+              <dt><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v7"/></svg> Semestre</dt>
+              <dd>Concluyendo el cuarto semestre</dd>
+            </div>
+            <div>
+              <dt><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6v12m-6-6h12"/><circle cx="12" cy="12" r="9"/></svg> Inicio de la carrera</dt>
+              <dd>Febrero de 2025</dd>
+            </div>
+          </dl>
+        </div>
+        <figure class="code-card" aria-labelledby="developer-file">
+          <figcaption id="developer-file">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg>
+            developer.js
+          </figcaption>
+          <pre><code><span class="code-line"><span class="line-number" aria-hidden="true">1</span><span><span class="code-keyword">const</span> developer = {</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">2</span><span>  <span class="code-property">name</span>: <span class="code-string">'Omar Cruz'</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">3</span><span>  <span class="code-property">education</span>: <span class="code-string">'IPN - UPIICSA'</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">4</span><span>  <span class="code-property">interests</span>: [</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">5</span><span>    <span class="code-string" lang="en">'Software Development'</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">6</span><span>    <span class="code-string" lang="en">'Artificial Intelligence'</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">7</span><span>    <span class="code-string" lang="en">'IT &amp; Technical Support'</span></span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">8</span><span>  ],</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">9</span><span>  <span class="code-property">learning</span>: <span class="code-keyword">true</span></span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">10</span><span>};</span></span></code></pre>
+        </figure>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section section-tinted" aria-labelledby="titulo-proyectos">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="section-label">Trabajo seleccionado</p>
+          <h2 id="titulo-proyectos">Proyectos destacados</h2>
+        </header>
+        <div class="projects-grid">
+          <article class="project-card project-featured" aria-labelledby="proyecto-omenpulse" data-reveal>
+            <div class="project-media media-pulse">
+              <img src="assets/images/omenpulse.svg" alt="" width="440" height="338" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Personal · Desarrollo individual</span><span class="state state-ready">Primera versión funcional</span></div>
+              <h3 id="proyecto-omenpulse">OmenPulse</h3>
+              <p class="project-date"><time datetime="2026-09">Septiembre de 2026</time> – Actualidad · Primera versión funcional en <time datetime="2026-11">noviembre de 2026</time>.</p>
+              <p>Aplicación portable de monitoreo de hardware en tiempo real para Windows. Registra métricas de rendimiento, identifica eventos relevantes durante sesiones de juego y genera reportes que ayudan a comprender el comportamiento del equipo.</p>
+              <ul class="tags" aria-label="Tecnologías"><li>C++</li><li>DirectX 11</li><li>Dear ImGui</li><li>Windows API</li></ul>
+              <a class="button button-primary project-cta" href="projects/omenpulse.html">Ver proyecto<span class="sr-only"> OmenPulse</span></a>
+              <details class="project-details">
+                <summary><span>Ver detalles<span class="sr-only"> de OmenPulse</span></span><span class="detail-indicator" aria-hidden="true"></span></summary>
+                <p>El overlay se puede personalizar y los eventos se pueden revisar al terminar una sesión. Las lecturas térmicas se realizan en un proceso auxiliar.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="proyecto-mineria" data-reveal>
+            <div class="project-media media-mining">
+              <svg aria-hidden="true" viewBox="0 0 96 80" fill="none"><path d="m25 38 22-22 14 14-22 22m10-36 8-8 20 20-8 8M40 51 24 67l-8-8 16-16m26 16 9-7 13 9-10 13H55l-6-8 9-7Z"/><path d="m59 27 8-8m-9 40 7 7m2-14-2 14 5 8" class="soft-stroke"/></svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Personal · Individual</span><span class="state state-progress">En desarrollo</span></div>
+              <h3 id="proyecto-mineria">Dig to the Core</h3>
+              <p class="project-date">Desde <time datetime="2026-12">diciembre de 2026</time></p>
+              <p>Videojuego de simulación minera desarrollado en Roblox Studio, centrado en la exploración subterránea, la extracción de minerales y la progresión de herramientas.</p>
+              <ul class="tags" aria-label="Tecnologías"><li>Roblox Studio</li><li>Luau</li></ul>
+              <a class="button button-primary project-cta" href="projects/dig-to-the-core.html">Ver proyecto<span class="sr-only"> Dig to the Core</span></a>
+              <details class="project-details">
+                <summary><span>Ver detalles<span class="sr-only"> de Dig to the Core</span></span><span class="detail-indicator" aria-hidden="true"></span></summary>
+                <p>Desarrollo el proyecto de forma individual y uso Codex como apoyo para probar el funcionamiento de las mecánicas.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="proyecto-joyeria" data-reveal>
+            <div class="project-media media-jewelry">
+              <svg aria-hidden="true" viewBox="0 0 96 80" fill="none"><path d="M14 28 28 13h40l14 15-34 39L14 28Zm0 0h68M32 28l16 39 16-39M28 13l4 15 16-15 16 15 4-15"/><path d="M48 67v6m32-59 5-5m-70 5-5-5" class="soft-stroke"/></svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Equipo de 4 integrantes</span><span class="state state-done">Proyecto académico finalizado</span></div>
+              <h3 id="proyecto-joyeria">Joyería JIOC</h3>
+              <p class="project-date"><time datetime="2026-11">Noviembre</time> – <time datetime="2026-12">diciembre de 2026</time></p>
+              <p>Sistema de gestión comercial desarrollado en C++ para administrar productos, clientes, empleados y operaciones de venta de una joyería ficticia.</p>
+              <ul class="tags" aria-label="Tecnologías"><li>C++</li><li>Estructuras de datos</li><li>Algoritmos de ordenamiento</li></ul>
+              <a class="button button-primary project-cta" href="projects/joyeria-jioc.html">Ver proyecto<span class="sr-only"> Joyería JIOC</span></a>
+              <details class="project-details">
+                <summary><span>Ver detalles<span class="sr-only"> de Joyería JIOC</span></span><span class="detail-indicator" aria-hidden="true"></span></summary>
+                <p>Desarrollé el módulo de productos y participé en la integración de los demás módulos del equipo.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="proyecto-sensor" data-reveal>
+            <div class="project-media media-sensor">
+              <svg aria-hidden="true" viewBox="0 0 96 80" fill="none"><rect x="12" y="16" width="72" height="48" rx="8"/><path d="M21 41h12l6-13 10 25 9-18 5 6h12"/><path d="M29 72h38M31 9h34" class="soft-stroke"/></svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Equipo de 6 integrantes</span><span class="state state-done">Proyecto académico finalizado</span></div>
+              <h3 id="proyecto-sensor">Sensor de ronquidos</h3>
+              <p class="project-date"><time datetime="2026-09">Septiembre</time> – <time datetime="2026-11">noviembre de 2026</time></p>
+              <p>Simulación interactiva desarrollada en Godot para representar eventos acústicos nocturnos mediante un autómata y técnicas de análisis de lenguajes formales.</p>
+              <ul class="tags" aria-label="Tecnologías"><li>Godot</li><li>GDScript</li><li>Autómatas</li></ul>
+              <a class="button button-primary project-cta" href="projects/sensor-de-ronquidos.html">Ver proyecto<span class="sr-only"> Sensor de ronquidos</span></a>
+              <details class="project-details">
+                <summary><span>Ver detalles<span class="sr-only"> del Sensor de ronquidos</span></span><span class="detail-indicator" aria-hidden="true"></span></summary>
+                <p>Participé en el diseño y la programación del autómata y en la documentación del proyecto.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section" aria-labelledby="titulo-habilidades">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="section-label">Competencias</p>
+          <h2 id="titulo-habilidades">Habilidades técnicas</h2>
+        </header>
+        <div class="skills-grid">
+          <div class="skills-column">
+            <div class="skills-card" data-reveal>
+              <h3>Lenguajes de programación</h3>
+              <dl class="skills-list">
+                <div><dt>C</dt><dd class="level-advanced">Avanzado</dd></div>
+                <div><dt>C++</dt><dd class="level-advanced">Avanzado</dd></div>
+                <div><dt>Java</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>JavaScript</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>Python</dt><dd>Básico</dd></div>
+              </dl>
+            </div>
+            <div class="skills-card" data-reveal>
+              <h3>Desarrollo web</h3>
+              <dl class="skills-list">
+                <div><dt>HTML</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>CSS</dt><dd>Básico</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="skills-column">
+            <div class="skills-card" data-reveal>
+              <h3>Bases de datos</h3>
+              <dl class="skills-list">
+                <div><dt>SQL</dt><dd>Básico</dd></div>
+                <div><dt>MySQL</dt><dd>Básico</dd></div>
+                <div><dt>NoSQL</dt><dd>Básico</dd></div>
+                <div><dt>Diseño de bases de datos</dt><dd>Básico</dd></div>
+              </dl>
+            </div>
+            <div class="skills-card" data-reveal>
+              <h3>Ofimática</h3>
+              <dl class="skills-list">
+                <div><dt>Microsoft Word</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>Microsoft PowerPoint</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>Microsoft Excel</dt><dd>Básico</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="skills-column skills-column-wide">
+            <div class="skills-card" data-reveal>
+              <h3>Herramientas y sistemas</h3>
+              <dl class="skills-list">
+                <div><dt>Windows</dt><dd class="level-advanced">Avanzado</dd></div>
+                <div><dt>Linux</dt><dd>Básico</dd></div>
+                <div><dt>Git y GitHub</dt><dd>Básico</dd></div>
+                <div><dt>Herramientas de inteligencia artificial</dt><dd class="level-intermediate">Intermedio</dd></div>
+                <div><dt>Redes informáticas</dt><dd>Básico</dd></div>
+                <div><dt>Estructuras de datos</dt><dd class="level-intermediate">Intermedio</dd></div>
+              </dl>
+            </div>
+            <div class="skills-card personal-skills" data-reveal>
+              <h3>Competencias personales</h3>
+              <ul class="tags">
+                <li>Trabajo en equipo</li>
+                <li>Pensamiento lógico</li>
+                <li>Resolución de problemas</li>
+                <li>Iniciativa</li>
+                <li>Responsabilidad</li>
+                <li>Comunicación</li>
+                <li>Pensamiento crítico</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion" class="section section-tinted" aria-labelledby="titulo-formacion">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="section-label">Trayectoria académica</p>
+          <h2 id="titulo-formacion">Formación y certificaciones</h2>
+        </header>
+        <div class="education-layout">
+          <ol class="timeline" aria-label="Formación académica">
+            <li data-reveal>
+              <p class="timeline-date"><time datetime="2025-02">2025</time> – <time datetime="2028">2028</time> · Egreso estimado</p>
+              <h3>Ciencias de la Informática</h3>
+              <p>Instituto Politécnico Nacional — UPIICSA</p>
+            </li>
+            <li data-reveal>
+              <p class="timeline-date"><time datetime="2019">2019</time> – <time datetime="2024">2024</time> · Título en trámite</p>
+              <h3>Técnico en Programación</h3>
+              <p>CBTis No. 59</p>
+            </li>
+          </ol>
+          <div class="education-aside">
+            <article class="info-card" data-reveal>
+              <h3>Certificación</h3>
+              <p class="info-emphasis">Introducción a Cisco Packet Tracer</p>
+              <p>Cisco Networking Academy · <time datetime="2026-11">Noviembre de 2026</time></p>
+            </article>
+            <article class="info-card" data-reveal>
+              <h3>Idiomas</h3>
+              <dl class="language-list">
+                <div><dt>Español</dt><dd>Nativo</dd></div>
+                <div><dt>Inglés</dt><dd>Básico A2 (autoevaluación sin certificación). Comprensión de textos y documentación técnica.</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact-section" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <div>
+            <p class="section-label">Contacto</p>
+            <h2 id="titulo-contacto">Hablemos</h2>
+            <p>Si te interesa conocer más sobre mis proyectos, intercambiar ideas o explorar oportunidades de colaboración profesional, puedes ponerte en contacto conmigo por correo electrónico.</p>
+            <address><a id="contact-email" href="mailto:omarcruzortega07@gmail.com">omarcruzortega07@gmail.com</a></address>
+            <p id="copy-status" class="copy-status" role="status"></p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:omarcruzortega07@gmail.com">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+              Enviar correo
+            </a>
+            <button id="copy-email" class="button button-secondary" type="button" aria-describedby="copy-status" hidden>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              Copiar correo
+            </button>
+            <!-- Agregar aquí enlaces de LinkedIn y GitHub cuando existan perfiles confirmados. -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-owner">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <p>© 2026 Omar Josue Cruz Ortega <span class="site-version">v1.0.0</span></p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegación secundaria">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+        <a class="back-top" href="#inicio">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg>
+          Volver al inicio
+        </a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

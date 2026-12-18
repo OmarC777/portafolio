@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="description" content="Joyería JIOC, proyecto académico grupal de gestión comercial en C++ y contribución de Omar Cruz al módulo de productos.">
+  <meta property="og:title" content="Joyería JIOC | Omar Cruz">
+  <meta property="og:description" content="Proyecto académico de consola en C++ con cinco módulos y una contribución individual al catálogo de productos.">
+  <title>Joyería JIOC | Omar Cruz</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <link rel="stylesheet" href="../css/joyeria-jioc.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/project.js" defer></script>
+</head>
+<body class="case-page jioc-page">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Omar Cruz, portafolio">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <span class="brand-name" aria-hidden="true">Omar Cruz</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" hidden><span class="menu-icon" aria-hidden="true"></span><span>Menú</span></button>
+      <nav id="navegacion" class="site-nav" aria-label="Navegación principal">
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="#contribucion">Mi contribución</a>
+        <a href="#galeria">Galería</a>
+        <a class="nav-contact" href="../index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="case-hero" id="inicio" aria-labelledby="titulo-jioc">
+      <div class="container">
+        <nav class="case-breadcrumb" aria-label="Ruta de navegación">
+          <a href="../index.html#proyectos">Proyectos</a><span aria-hidden="true">/</span><span aria-current="page">Joyería JIOC</span>
+        </nav>
+        <div class="case-hero-layout">
+          <div class="case-hero-copy">
+            <h1 id="titulo-jioc">Joyería JIOC</h1>
+            <p class="case-tagline">Sistema de gestión comercial en C++.</p>
+            <p class="case-copy">Aplicación de consola de la asignatura Algoritmos Computacionales. Simula la administración de una joyería ficticia mediante estructuras de datos y algoritmos de búsqueda y ordenamiento.</p>
+            <ul class="case-meta" aria-label="Ficha del proyecto">
+              <li>IPN – UPIICSA</li>
+              <li><time datetime="2026-11">Noviembre</time> – <time datetime="2026-12">diciembre de 2026</time></li>
+              <li><span class="state state-done">Proyecto académico finalizado</span></li>
+            </ul>
+            <div class="case-actions">
+              <a class="button button-primary" href="#contribucion">Ver mi contribución</a>
+              <a class="case-text-link" href="../index.html#proyectos">Volver a proyectos</a>
+            </div>
+          </div>
+          <div class="case-hero-visual">
+            <img src="../assets/projects/joyeria-jioc/images/menu-principal.webp" alt="Pantalla inicial de JIOC con el menú de sus módulos." width="770" height="704" fetchpriority="high">
+            <ul class="jioc-metrics" aria-label="Datos del proyecto">
+              <li class="case-card"><strong>5</strong> módulos</li>
+              <li class="case-card"><strong>4</strong> integrantes</li>
+              <li class="case-card"><strong>3</strong> algoritmos de ordenamiento</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="funcionalidades" aria-labelledby="titulo-funcionalidades">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-funcionalidades">Funcionalidades</h2></header>
+        <p class="case-copy">El sistema permite registrar, consultar, buscar, modificar y eliminar clientes, productos, empleados, ventas y detalles de venta. Gestiona existencias, calcula importes, ordena registros y conserva información en archivos de texto.</p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="contribucion" aria-labelledby="titulo-contribucion">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-contribucion">Mi contribución</h2></header>
+        <div class="case-copy">
+          <p>Desarrollé el módulo de productos, con registro, consulta, búsqueda, modificación y eliminación, además de la gestión de características, precios y existencias. También participé en la integración de clientes, empleados, ventas y detalles de venta.</p>
+          <p>Para productos utilicé una lista simplemente ligada, búsqueda secuencial y Merge Sort. Los registros se ordenaban por identificador, nombre, precio o cantidad disponible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-galeria">Galería</h2></header>
+        <h3 class="sr-only">Capturas de consola</h3>
+        <div class="case-grid case-grid-two jioc-gallery">
+          <figure class="gallery-item">
+            <a class="gallery-open" href="../assets/projects/joyeria-jioc/images/menu-principal.webp" aria-label="Ampliar Menú principal">
+              <img src="../assets/projects/joyeria-jioc/images/menu-principal.webp" alt="Consola con el logotipo de JIOC y opciones para clientes, productos, ventas, empleados y detalles de venta." width="770" height="704" loading="lazy" decoding="async">
+              <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+            </a>
+            <figcaption><h4>Menú principal</h4><p>Acceso a los cinco módulos del sistema.</p></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <a class="gallery-open" href="../assets/projects/joyeria-jioc/images/gestion-productos.webp" aria-label="Ampliar Gestión de productos">
+              <img src="../assets/projects/joyeria-jioc/images/gestion-productos.webp" alt="Menú de productos, criterios de Merge Sort y catálogo de ejemplo ordenado por identificador." width="1903" height="966" loading="lazy" decoding="async">
+              <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+            </a>
+            <figcaption><h4>Gestión de productos</h4><p>Administración y ordenamiento de registros mediante Merge Sort.</p></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="aprendizaje" aria-labelledby="titulo-aprendizaje">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-aprendizaje">Tecnologías y aprendizaje</h2></header>
+        <article class="case-card technology-card">
+          <ul class="tags" aria-label="Tecnologías del equipo">
+            <li>C++11</li><li>Dev-C++</li><li>struct, punteros y listas ligadas</li><li>CRUD</li>
+            <li>Búsqueda secuencial</li><li>Merge Sort, burbuja e inserción</li><li>Persistencia en archivos de texto</li>
+          </ul>
+          <p class="case-copy">Apliqué estructuras de datos, programación modular y algoritmos. El trabajo colaborativo me permitió integrar módulos en un sistema funcional.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title" aria-describedby="gallery-caption">
+    <div class="gallery-dialog-head">
+      <h2 id="gallery-title">Captura ampliada</h2>
+      <button type="button" class="button button-secondary gallery-close" id="gallery-close" autofocus>Cerrar</button>
+    </div>
+    <div class="gallery-dialog-media"><img id="gallery-full" alt=""></div>
+    <p id="gallery-caption"></p>
+    <div class="gallery-dialog-controls">
+      <button type="button" class="button button-secondary" id="gallery-previous" aria-label="Captura anterior">Anterior</button>
+      <p id="gallery-count" role="status" aria-atomic="true"></p>
+      <button type="button" class="button button-secondary" id="gallery-next" aria-label="Captura siguiente">Siguiente</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-owner"><span class="brand-mark" aria-hidden="true">OC</span><p>© 2026 Omar Josue Cruz Ortega <span class="site-version">v1.0.0</span></p></div>
+      <nav class="footer-nav" aria-label="Navegación secundaria"><a href="../index.html#proyectos">Volver a proyectos</a><a href="../index.html#contacto">Contacto</a><a class="back-top" href="#inicio">Volver al inicio</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

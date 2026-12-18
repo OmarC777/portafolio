@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="description" content="Caso de estudio de OmenPulse v1.0, aplicación portable de monitoreo de hardware para Windows creada por Omar Cruz.">
+  <meta property="og:title" content="OmenPulse v1.0 | Omar Cruz">
+  <meta property="og:description" content="Telemetría, capturas de la aplicación y arquitectura del proyecto OmenPulse.">
+  <title>OmenPulse v1.0 | Omar Cruz</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/project.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/project.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="Omar Cruz, portafolio">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <span class="brand-name" aria-hidden="true">Omar Cruz</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" hidden><span class="menu-icon" aria-hidden="true"></span><span>Menú</span></button>
+      <nav id="navegacion" class="site-nav" aria-label="Navegación principal">
+        <a href="../index.html">Portafolio</a>
+        <a href="../index.html#proyectos">Proyectos</a>
+        <a href="#demostracion">Demostración</a>
+        <a href="#arquitectura">Arquitectura</a>
+        <a class="nav-contact" href="../index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="case-hero" id="inicio" aria-labelledby="titulo-omenpulse">
+      <div class="container">
+        <nav class="case-breadcrumb" aria-label="Ruta de navegación"><a href="../index.html#proyectos">Proyectos</a><span aria-hidden="true">/</span><span aria-current="page">OmenPulse</span></nav>
+        <div class="case-hero-layout">
+          <div class="case-hero-copy">
+            <p class="section-label">Proyecto personal / Desarrollo de software</p>
+            <h1 id="titulo-omenpulse">OmenPulse <span>v1.0</span></h1>
+            <p class="case-tagline">Entender el rendimiento, más allá de monitorearlo.</p>
+            <p class="case-copy">OmenPulse es una aplicación portable para Windows que combina monitoreo de hardware en tiempo real, un overlay personalizable y reportes de sesiones de juego para ayudar a comprender el rendimiento del equipo e identificar posibles limitaciones.</p>
+            <div class="case-actions">
+              <a class="button button-primary" href="#demostracion">Ver demostración</a>
+              <a class="button button-secondary" href="#arquitectura">Arquitectura técnica</a>
+              <a class="case-text-link" href="../index.html#proyectos">Volver a proyectos</a>
+            </div>
+          </div>
+          <div class="case-hero-visual">
+            <img src="../assets/images/omenpulse.svg" alt="" width="440" height="338">
+            <ul class="tags" aria-label="Tecnologías destacadas"><li>C++</li><li>DirectX 11</li><li>Dear ImGui</li><li>Windows API</li></ul>
+          </div>
+        </div>
+        <ul class="case-meta" aria-label="Datos destacados"><li><span class="state state-ready">Primera versión funcional</span></li><li>Desarrollo individual</li><li>Windows x64</li><li>Proyecto personal</li></ul>
+      </div>
+    </section>
+    <nav class="case-index" aria-label="Índice de OmenPulse">
+      <div class="container"><a href="#motivacion">Motivación</a><a href="#funcionalidades">Funcionalidades</a><a href="#demostracion">Demostración</a><a href="#galeria">Galería</a><a href="#arquitectura">Arquitectura</a><a href="#tecnologias">Tecnologías</a><a href="#retos">Aprendizajes</a><a href="#estado">Estado y futuro</a></div>
+    </nav>
+
+    <section class="section" id="motivacion" aria-labelledby="titulo-motivacion">
+      <div class="container">
+        <header class="section-heading"><p class="section-label">Origen del proyecto</p><h2 id="titulo-motivacion">¿Por qué desarrollé OmenPulse?</h2></header>
+        <div class="case-split case-story">
+          <div class="case-copy">
+            <p>OmenPulse nació de mi necesidad de tener una mejor idea sobre el rendimiento real de mi computadora, especialmente durante sesiones de videojuegos.</p>
+            <p>Más allá de monitorear componentes, quería comprender qué estaba sucediendo mientras jugaba: si mi tarjeta gráfica se estaba quedando corta para mis necesidades, si el procesador estaba limitando el rendimiento o si existían otros problemas relacionados con el hardware.</p>
+            <p>Por ello, desarrollé una aplicación que combina monitoreo, registro de eventos y generación de reportes, permitiéndome revisar información después de jugar y tomar decisiones más informadas sobre la configuración o futuras actualizaciones de mi equipo.</p>
+            <p>Al terminar una partida podía recordar dónde había percibido una caída de rendimiento, pero las lecturas instantáneas ya habían pasado. La idea del registro surgió de esa diferencia entre observar lo que ocurre y conservar información de la sesión.</p>
+          </div>
+          <div class="case-aside">
+            <blockquote class="case-quote"><p>No quería únicamente saber cuánto estaba utilizando mi computadora, sino entender mejor qué estaba sucediendo con ella.</p></blockquote>
+            <p class="case-note">Los reportes aportan información para investigar posibles limitaciones de rendimiento. La versión 1.0 no realiza diagnósticos automáticos concluyentes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="funcionalidades" aria-labelledby="titulo-funcionalidades">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-funcionalidades">Funcionalidades principales</h2></header>
+        <p class="case-lead">El panel permite consultar el estado actual del equipo. Durante el juego, la superposición mantiene a la vista las lecturas elegidas y el registro conserva los eventos que se pueden revisar al finalizar.</p>
+        <div class="case-grid feature-grid">
+          <article class="case-card"><h3>Telemetría en tiempo real</h3><p>Seguimiento de CPU, GPU, temperaturas, RAM, VRAM y FPS.</p><p class="case-card-detail">El panel reúne porcentajes de utilización y lecturas de memoria y temperatura. En el overlay se muestran las métricas seleccionadas durante la partida.</p></article>
+          <article class="case-card"><h3>Overlay personalizable</h3><p>Visualización de métricas durante sesiones de juego, con posición, colores, dimensiones y apariencia configurables.</p><p class="case-card-detail">La vista previa permite revisar la posición y el aspecto de la superposición al cambiar los ajustes.</p></article>
+          <article class="case-card"><h3>Umbrales y eventos</h3><p>Límites de temperatura y criterios para registrar cambios significativos en la actividad de la GPU.</p><p class="case-card-detail">Los umbrales de CPU y GPU se pueden ajustar por separado. La carga base y la caída de actividad permiten configurar el criterio de seguimiento gráfico.</p></article>
+          <article class="case-card"><h3>Reportes de sesiones</h3><p>Registro de eventos y exportación de información para su análisis posterior.</p><p class="case-card-detail">Al terminar una sesión se pueden revisar los eventos con marca de tiempo y exportar esa información para volver a consultarla.</p></article>
+          <article class="case-card"><h3>Configuración y atajos</h3><p>Selección de métricas visibles, preferencias persistentes y cambio entre modos de juego y edición.</p><p class="case-card-detail">La configuración se guarda localmente en JSON. El teclado permite cambiar al modo de edición para ajustar el overlay.</p></article>
+          <article class="case-card"><h3>Tolerancia a fallos</h3><p>Continuidad de las métricas disponibles cuando determinados sensores no pueden proporcionar información.</p><p class="case-card-detail">La aplicación muestra N/D en la lectura térmica afectada y mantiene el acceso a las demás métricas disponibles.</p></article>
+        </div>
+        <details class="case-card case-disclosure feature-detail">
+          <summary><span>Cómo se registra una posible irregularidad de GPU</span><span aria-hidden="true" class="detail-indicator"></span></summary>
+          <div><p>El mecanismo toma tres lecturas altas y dos bajas de actividad gráfica como indicio de una caída de carga. El registro ayuda a revisar la sesión. Por sí solo, no confirma stuttering ni determina su causa.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="demostracion" aria-labelledby="titulo-demostracion">
+      <div class="container">
+        <header class="section-heading"><p class="section-label">OmenPulse en funcionamiento</p><h2 id="titulo-demostracion">Demostración de la aplicación</h2></header>
+        <p class="case-lead" id="video-alternativa">OmenPulse v1.0 durante una sesión real de Resident Evil 3 Remake. El overlay permite consultar FPS, utilización y temperaturas de los componentes mientras se desarrolla la partida.</p>
+        <figure class="case-player">
+          <video controls playsinline preload="none" width="1366" height="768" aria-label="Demostración de OmenPulse durante Resident Evil 3 Remake" aria-describedby="video-alternativa" poster="../assets/projects/omenpulse/video/omenpulse-demo-poster.webp">
+            <source src="../assets/projects/omenpulse/video/omenpulse-demo.mp4" type="video/mp4">
+            <a href="../assets/projects/omenpulse/video/omenpulse-demo.mp4">Abrir la demostración en MP4</a>
+          </video>
+          <figcaption>Grabación sin audio. El overlay aparece en la esquina superior derecha. Puedes usar los controles del reproductor para ir a otro momento o ampliar la imagen a pantalla completa.</figcaption>
+        </figure>
+        <div class="case-gallery" id="galeria" role="group" aria-labelledby="titulo-galeria">
+          <header class="section-heading"><h3 id="titulo-galeria">Explora OmenPulse</h3><p class="case-copy">Capturas reales de la primera versión funcional. Abre una imagen para leer la interfaz a tamaño completo. En el visor puedes pasar de una captura a la siguiente con las flechas o volver a la miniatura con Escape.</p></header>
+          <div class="case-grid gallery-grid">
+            <figure class="gallery-item">
+              <a class="gallery-open" href="../assets/projects/omenpulse/images/dashboard.webp" aria-label="Ampliar Panel de monitoreo">
+                <img src="../assets/projects/omenpulse/images/dashboard-thumb.webp" alt="Panel con barras de carga y temperatura de CPU y GPU, lecturas de RAM y VRAM y controles para finalizar o exportar una sesión." width="683" height="360" loading="lazy" decoding="async">
+                <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+              </a>
+              <figcaption><h4>Panel de monitoreo</h4><p>Métricas de hardware, umbrales activos y controles de sesión.</p><p class="gallery-context">La pantalla reúne las lecturas en vivo y el resumen de sesión. Esta captura muestra el estado sin alertas registradas.</p></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <a class="gallery-open" href="../assets/projects/omenpulse/images/customization.webp" aria-label="Ampliar Personalización">
+                <img src="../assets/projects/omenpulse/images/customization-thumb.webp" alt="Pestaña Personalización con controles de opacidad del fondo y del overlay, escala, colores y una vista previa." width="683" height="360" loading="lazy" decoding="async">
+                <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+              </a>
+              <figcaption><h4>Personalización</h4><p>Ajustes de opacidad, escala de texto y colores.</p><p class="gallery-context">La vista previa permite comprobar la apariencia del overlay mientras se ajustan los parámetros.</p></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <a class="gallery-open" href="../assets/projects/omenpulse/images/overlay-settings.webp" aria-label="Ampliar Configuración del overlay">
+                <img src="../assets/projects/omenpulse/images/overlay-settings-thumb.webp" alt="Campos de posición X e Y, ajuste de ancho y casillas para mostrar CPU, GPU, RAM, temperaturas y VRAM." width="683" height="360" loading="lazy" decoding="async">
+                <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+              </a>
+              <figcaption><h4>Configuración del overlay</h4><p>Posición, dimensiones y métricas visibles.</p><p class="gallery-context">El panel permite ajustar el ancho y elegir los indicadores que aparecen en la superposición.</p></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <a class="gallery-open" href="../assets/projects/omenpulse/images/thresholds.webp" aria-label="Ampliar Umbrales">
+                <img src="../assets/projects/omenpulse/images/thresholds-thumb.webp" alt="Controles de temperatura de CPU y GPU, carga base de GPU y caída de carga. La interfaz explica la secuencia de lecturas usada como indicio." width="683" height="360" loading="lazy" decoding="async">
+                <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+              </a>
+              <figcaption><h4>Umbrales</h4><p>Límites térmicos y criterios de detección de cambios de actividad gráfica.</p><p class="gallery-context">Los límites térmicos y el cambio de carga se pueden ajustar de acuerdo con el comportamiento del equipo.</p></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <a class="gallery-open" href="../assets/projects/omenpulse/images/keyboard-shortcuts.webp" aria-label="Ampliar Atajos de teclado">
+                <img src="../assets/projects/omenpulse/images/keyboard-shortcuts-thumb.webp" alt="Pestaña Atajos con el selector de tecla abierto y las opciones Insert y F9." width="683" height="360" loading="lazy" decoding="async">
+                <span class="gallery-zoom" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></span>
+              </a>
+              <figcaption><h4>Atajos de teclado</h4><p>Cambio rápido entre los modos de juego y edición.</p><p class="gallery-context">El selector permite elegir Insert o F9 para alternar entre los dos modos.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="arquitectura" aria-labelledby="titulo-arquitectura">
+      <div class="container">
+        <header class="section-heading"><p class="section-label">Ingeniería del software</p><h2 id="titulo-arquitectura">Arquitectura diseñada para la estabilidad</h2></header>
+        <p class="case-lead">OmenPulse separa la interfaz principal de las consultas térmicas para reducir el riesgo de bloqueos provocados por lecturas lentas o fallos de sensores.</p>
+        <figure class="architecture-figure" aria-labelledby="arch-caption" aria-describedby="arch-description">
+          <figcaption id="arch-caption">Flujo lógico de OmenPulse</figcaption>
+          <div class="architecture-node architecture-hardware"><span>Origen</span><strong>Hardware del equipo</strong></div>
+          <div class="architecture-branches">
+            <div class="architecture-lane">
+              <p class="architecture-flow">Telemetría general</p>
+              <div class="architecture-node architecture-main"><span>Proceso principal</span><strong><code>OmenPulse.exe</code></strong></div>
+            </div>
+            <div class="architecture-lane">
+              <p class="architecture-flow">Consultas térmicas</p>
+              <div class="architecture-node"><strong>Open Hardware Monitor</strong></div>
+              <div class="architecture-connector" aria-hidden="true"></div>
+              <div class="architecture-node"><span>Proceso auxiliar</span><strong><code>OmenPulse.Ohm.exe</code></strong></div>
+            </div>
+          </div>
+          <p class="architecture-transfer"><strong>Lecturas térmicas</strong> · Del proceso auxiliar al proceso principal</p>
+          <p class="architecture-output-label">Salidas y persistencia del proceso principal</p>
+          <ul class="architecture-outputs"><li>Interfaz y overlay</li><li>Registro de eventos</li><li>Exportación de reportes</li><li><code>config.json</code> local</li></ul>
+          <p id="arch-description">El proceso principal integra la telemetría general y las lecturas térmicas entregadas por el auxiliar. Open Hardware Monitor se consulta desde ese proceso separado. El principal presenta los datos, registra y exporta eventos, y conserva las preferencias localmente.</p>
+        </figure>
+        <div class="case-grid case-grid-two architecture-details">
+          <article class="case-card"><h3><code>OmenPulse.exe</code> <span>· Proceso principal</span></h3><p>Gestiona la interfaz, el overlay, la telemetría, el registro de eventos y la exportación de reportes.</p><p class="case-card-detail">También carga las preferencias guardadas y administra el ciclo de vida del auxiliar. Las tareas de interfaz continúan con las lecturas disponibles.</p></article>
+          <article class="case-card"><h3><code>OmenPulse.Ohm.exe</code> <span>· Proceso auxiliar</span></h3><p>Aísla las consultas térmicas realizadas mediante Open Hardware Monitor y .NET Framework.</p><p class="case-card-detail">El auxiliar concentra las lecturas de sensores en un proceso independiente. Esa separación permite gestionar respuestas tardías sin esperar por ellas en el renderizado principal.</p></article>
+        </div>
+        <p class="case-note architecture-note">La separación permite que una consulta térmica tenga su propio tiempo de espera. Si la respuesta vence o Windows restringe el sensor, el panel puede indicar que esa lectura no está disponible y conservar la información de los demás componentes.</p>
+        <div class="architecture-disclosures">
+          <h3>Detalles de implementación</h3>
+          <details class="case-card case-disclosure"><summary><span>Concurrencia y sincronización</span><span aria-hidden="true" class="detail-indicator"></span></summary><div><p>El cierre se coordina con <code>std::atomic</code>, <code>std::condition_variable</code> y Windows Job Objects. Los recursos compartidos se protegen con <code>std::mutex</code> y <code>try_lock</code>.</p></div></details>
+          <details class="case-card case-disclosure"><summary><span>Gestión de errores y estado N/D</span><span aria-hidden="true" class="detail-indicator"></span></summary><div><p>Si una lectura térmica falla o llega tarde, la interfaz muestra N/D para esa métrica y conserva los datos disponibles. La separación de procesos reduce la exposición del renderizado a una consulta bloqueada.</p></div></details>
+          <details class="case-card case-disclosure"><summary><span>Persistencia de preferencias</span><span aria-hidden="true" class="detail-indicator"></span></summary><div><p>El ejecutable usa rutas relativas a su ubicación para guardar en <code>config.json</code> la apariencia del overlay, las métricas visibles y los criterios de seguimiento. La configuración queda en el equipo.</p></div></details>
+          <details class="case-card case-disclosure"><summary><span>Compilación Release y portabilidad</span><span aria-hidden="true" class="detail-indicator"></span></summary><div><p>La compilación nativa de Windows x64 usa <code>/O2</code>, <code>/GL</code>, <code>/DNDEBUG</code>, <code>/MT</code> y <code>/LTCG</code>. El runtime de C++ se enlaza estáticamente en el ejecutable principal. La distribución es portable. El auxiliar conserva sus requisitos de .NET Framework y Open Hardware Monitor.</p></div></details>
+          <details class="case-card case-disclosure"><summary><span>Requisitos y consideraciones de seguridad</span><span aria-hidden="true" class="detail-indicator"></span></summary><div><p>Windows 10 u 11 de 64 bits. La lectura de sensores requiere permisos de administrador. El auxiliar usa .NET Framework 4.5 o superior y OpenHardwareMonitorLib.dll.</p><p>Los mecanismos de protección de Windows pueden restringir el acceso a ciertos sensores. En ese caso, las temperaturas afectadas aparecen como N/D y el resto de las métricas disponibles continúa funcionando.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tecnologias" aria-labelledby="titulo-tecnologias">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-tecnologias">Stack tecnológico</h2></header>
+        <div class="case-grid technology-grid">
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16v10H4z M8 11l2 2-2 2m5 0h3"/></svg>Desarrollo nativo</h3>
+            <ul class="tags"><li>C++</li></ul>
+            <p>Procesa datos de telemetría, administra recursos y coordina las tareas del ejecutable principal. El proyecto se compila para Windows x64.</p>
+          </article>
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v12H3z M8 21h8m-4-4v4"/></svg>Renderizado e interfaz</h3>
+            <ul class="tags"><li>DirectX 11</li><li>Dear ImGui</li></ul>
+            <p>DirectX 11 se usa para renderizar. Dear ImGui aporta los componentes gráficos del panel, las opciones de configuración y el overlay.</p>
+          </article>
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16v12H4z M4 10h16"/></svg>Integración con el sistema</h3>
+            <ul class="tags"><li>Windows API</li></ul>
+            <p>Permite trabajar con la ventana y los procesos de Windows. Los Job Objects ayudan a gestionar el cierre del auxiliar. GetModuleFileNameW permite resolver rutas relativas al ejecutable para mantener el paquete portable.</p>
+          </article>
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8h8v8H8z M10 4v4m4-4v4m-4 8v4m4-4v4M4 10h4m-4 4h4m8-4h4m-4 4h4"/></svg>Sensores y hardware</h3>
+            <ul class="tags"><li>Open Hardware Monitor</li><li>NVIDIA NVML</li><li>AMD ADL</li></ul>
+            <p>Open Hardware Monitor se utiliza para consultar sensores térmicos. NVML y ADL se relacionan con la obtención de información de GPU NVIDIA y AMD, respectivamente.</p>
+          </article>
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h6v10H4z m10 0h6v10h-6z M10 12h4"/></svg>Proceso auxiliar</h3>
+            <ul class="tags"><li>.NET Framework</li></ul>
+            <p>Es el entorno de ejecución del componente auxiliar. Allí se usa OpenHardwareMonitorLib.dll para atender las consultas térmicas fuera del ejecutable principal. Se requiere .NET Framework 4.5 o superior para ese componente.</p>
+          </article>
+          <article class="case-card technology-card">
+            <h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H7v5l-3 3 3 3v5h2m6-16h2v5l3 3-3 3v5h-2"/></svg>Configuración</h3>
+            <ul class="tags"><li>nlohmann/json</li><li>JSON</li></ul>
+            <p>La biblioteca nlohmann/json procesa el formato JSON. El archivo local conserva la personalización, la selección de métricas y los criterios de seguimiento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="retos" aria-labelledby="titulo-retos">
+      <div class="container">
+        <header class="section-heading"><h2 id="titulo-retos">Retos durante el desarrollo</h2></header>
+        <div class="case-split">
+          <ul class="case-checklist case-copy">
+            <li>Aislar las consultas térmicas para reducir bloqueos.</li>
+            <li>Coordinar procesos independientes y gestionar recursos compartidos.</li>
+            <li>Mantener las métricas disponibles ante fallos de sensores.</li>
+            <li>Integrar una interfaz personalizable y un sistema de reportes.</li>
+          </ul>
+          <div class="case-copy">
+            <h3>Lo que aprendí</h3>
+            <p>El desarrollo de OmenPulse me permitió aplicar conocimientos de C++ a un problema real y trabajar con interfaces gráficas nativas, integración de bibliotecas, gestión de procesos, concurrencia y manejo de errores.</p>
+            <p>Este proyecto fortaleció mi interés por el desarrollo de software y la creación de herramientas que resuelvan necesidades prácticas.</p>
+            <p>También aprendí a documentar las decisiones de arquitectura y a diseñar para que un fallo aislado deje disponibles las funciones que todavía pueden operar.</p>
+            <p>Al coordinar los procesos tuve que distinguir el cierre del auxiliar de la liberación de datos compartidos. En los reportes, el reto fue decidir qué eventos conservar para que la información sirviera al revisar la sesión.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="estado" aria-labelledby="titulo-estado">
+      <div class="container">
+        <header class="section-heading"><p class="section-label">Estado actual y futuro</p><h2 id="titulo-estado">Primera versión funcional</h2></header>
+        <div class="case-split">
+          <div class="case-copy">
+            <p>OmenPulse comenzó en <time datetime="2026-09">septiembre de 2026</time> y alcanzó su primera versión funcional en <time datetime="2026-11">noviembre del mismo año</time>. Actualmente cuenta con monitoreo, overlay personalizable, registro de eventos, exportación de reportes y un paquete portable preparado para pruebas.</p>
+            <p>La etapa siguiente es ampliar la validación con equipos reales y recopilar retroalimentación sobre la compatibilidad, el uso del overlay y la información que aporta el reporte de sesión.</p>
+            <p>Las pruebas de compatibilidad ayudarán a distinguir qué lecturas están disponibles en distintos equipos y cómo se comporta la aplicación cuando falta un sensor. Las propuestas de análisis se podrán valorar con esa información.</p>
+          </div>
+          <div class="case-card case-future">
+            <h3>Próximos objetivos</h3>
+            <p class="case-note">Propuestas para futuras versiones.</p>
+            <ul>
+              <li>Reportes más detallados y fáciles de interpretar.</li>
+              <li>Historial y comparación de sesiones.</li>
+              <li>Identificación de posibles patrones de rendimiento.</li>
+              <li>Orientación sobre posibles mejoras de hardware.</li>
+              <li>Mejoras de interfaz y compatibilidad.</li>
+            </ul>
+          </div>
+        </div>
+        <article class="case-card case-document" id="documentacion">
+          <div><p class="technology-category">Documentación técnica · PDF · 2 páginas</p><h3>Informe Técnico — OmenPulse v1.0</h3><p>Arquitectura, funcionamiento, compilación y distribución. Describe qué hace cada proceso, cómo se aislaron las consultas térmicas y qué requiere el paquete portable de Windows x64.</p></div>
+        </article>
+        <nav class="case-actions" aria-label="Continuar en el portafolio">
+          <a class="button button-primary" href="../index.html#proyectos">Volver a proyectos</a><a class="button button-secondary" href="../index.html#sobre-mi">Conocer más sobre mí</a><a class="button button-secondary" href="../index.html#contacto">Contactarme</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title" aria-describedby="gallery-caption">
+    <div class="gallery-dialog-head">
+      <h2 id="gallery-title">Captura ampliada</h2>
+      <button type="button" class="button button-secondary gallery-close" id="gallery-close" autofocus>Cerrar</button>
+    </div>
+    <div class="gallery-dialog-media"><img id="gallery-full" alt="" width="1366" height="720"></div>
+    <p id="gallery-caption"></p>
+    <div class="gallery-dialog-controls">
+      <button type="button" class="button button-secondary" id="gallery-previous" aria-label="Captura anterior">Anterior</button>
+      <p id="gallery-count" role="status" aria-atomic="true"></p>
+      <button type="button" class="button button-secondary" id="gallery-next" aria-label="Captura siguiente">Siguiente</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-owner"><span class="brand-mark" aria-hidden="true">OC</span><p>© 2026 Omar Josue Cruz Ortega <span class="site-version">v1.0.0</span></p></div>
+      <nav class="footer-nav" aria-label="Navegación secundaria"><a href="../index.html#proyectos">Volver a proyectos</a><a href="../index.html#contacto">Contacto</a><a class="back-top" href="#inicio">Volver al inicio</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
