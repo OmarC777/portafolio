@@ -35,7 +35,7 @@ jobs:
             echo "::error::Sustituye y autoriza el CV actualizado antes del lanzamiento."
             exit 1
           fi
-          if [ "$current" != "adde0eaff096426044fd5d009810b2d7f83166c0ee3d38fa58d29b59b1dfdbc3" ]; then
+          if [ "$current" != "9662853c5e70f37e7d2a5c07d7309dcbc72d162c5993480ab1da6f923e30cdc2" ]; then
             echo "::error::El CV no coincide con el documento actualizado autorizado."
             exit 1
           fi
